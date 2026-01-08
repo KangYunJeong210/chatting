@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Gemini Chat Saves</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="backBtn" class="icon-btn" aria-label="Back" hidden>←</button>
+        <div class="title-wrap">
+          <div class="app-title">Gemini Chat</div>
+          <div id="subTitle" class="sub-title">대화 목록</div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <button id="newBtn" class="btn">새 대화</button>
+      </div>
+    </header>
+
+    <!-- List View -->
+    <main id="listView" class="view">
+      <div class="list">
+        <div class="list-header">
+          <div class="hint">대화는 자동 저장돼요. (게임 세이브 슬롯처럼)</div>
+        </div>
+        <div id="threads" class="threads"></div>
+      </div>
+    </main>
+
+    <!-- Chat View -->
+    <main id="chatView" class="view" hidden>
+      <div id="messages" class="messages"></div>
+
+      <form id="composer" class="composer" autocomplete="off">
+        <textarea id="input" rows="1" placeholder="메시지를 입력…" maxlength="2000"></textarea>
+        <button id="sendBtn" type="submit" class="send-btn">전송</button>
+      </form>
+    </main>
+
+    <!-- Toast -->
+    <div id="toast" class="toast" hidden></div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
